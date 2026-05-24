@@ -2,7 +2,7 @@ import 'grade_type.dart';
 
 class Grade {
   final int id;
-  final double score; // 0-100
+  final double score;
   final GradeType type;
   final String description;
   final DateTime date;

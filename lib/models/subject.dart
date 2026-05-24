@@ -3,7 +3,7 @@ import 'grade.dart';
 class Subject {
   final int id;
   final String name;
-  final String icon; // emoji: 📘, 💻, 📗, etc.
+  final String icon;
   final List<Grade> grades;
 
   Subject({

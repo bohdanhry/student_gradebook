@@ -22,7 +22,7 @@ class _HomeScreenState extends State<HomeScreen> {
       Subject(
         id: 1,
         name: 'Mathematics',
-        icon: '📘',
+        icon: '📚',
         grades: [
           Grade(id: 1, score: 95, type: GradeType.exam, description: 'Midterm Exam', date: DateTime(2026, 1, 12)),
           Grade(id: 2, score: 90, type: GradeType.quiz, description: 'Quiz 5', date: DateTime(2026, 1, 10)),
@@ -34,7 +34,7 @@ class _HomeScreenState extends State<HomeScreen> {
       Subject(
         id: 2,
         name: 'Programming',
-        icon: '💻',
+        icon: '⌨️',
         grades: [
           Grade(id: 6, score: 88, type: GradeType.project, description: 'Flutter App', date: DateTime(2026, 1, 15)),
           Grade(id: 7, score: 84, type: GradeType.exam, description: 'Midterm', date: DateTime(2026, 1, 11)),
@@ -48,7 +48,7 @@ class _HomeScreenState extends State<HomeScreen> {
       Subject(
         id: 3,
         name: 'Physics',
-        icon: '📗',
+        icon: '➡️',
         grades: [
           Grade(id: 13, score: 75, type: GradeType.exam, description: 'Midterm', date: DateTime(2026, 1, 13)),
           Grade(id: 14, score: 68, type: GradeType.quiz, description: 'Quiz 2', date: DateTime(2026, 1, 7)),
@@ -59,7 +59,7 @@ class _HomeScreenState extends State<HomeScreen> {
       Subject(
         id: 4,
         name: 'History',
-        icon: '📜',
+        icon: '🕰️',
         grades: [
           Grade(id: 17, score: 55, type: GradeType.exam, description: 'Chapter Test', date: DateTime(2026, 1, 14)),
           Grade(id: 18, score: 62, type: GradeType.homework, description: 'Essay', date: DateTime(2026, 1, 8)),
@@ -305,7 +305,6 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
           ),
 
-          // Statistics Section
           Container(
             padding: const EdgeInsets.all(16),
             child: Row(
